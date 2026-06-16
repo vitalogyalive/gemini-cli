@@ -6,5 +6,21 @@
   },
   "general": {
     "devtools": true
+  },
+  "mcpServers": {
+    "llamaindex-rag": {
+      "command": "python",
+      "args": [
+        ".gemini/skills/llamaindex-rag/scripts/mcp_server.py",
+        "--index",
+        "./rag_index"
+      ],
+      "env": {
+        "GOOGLE_API_KEY": "${GOOGLE_API_KEY}"
+      },
+      "timeout": 30000,
+      "disabled": true,
+      "description": "LlamaIndex RAG server — enable by setting disabled:false after running setup.sh and index_docs.py"
+    }
   }
 }
